@@ -1,0 +1,27 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+body{
+    background-color: grey;
+    display: flex;
+    justify-content: center;
+    flex-direction: column;
+    align-items: center;
+    height: 100vh;
+}
+.local{
+    font-size: 25px;
+    margin-bottom: 15px;
+}
+.clock{
+    /* border: 1px solid ; */
+    padding: 10px 10px 10px 30px;
+    height: 49px;
+    width: 190px;
+    font-size: 25px;
+    background-color: darkorange;
+    border-radius: 15px;
+    /* text-align: center; */
+}
